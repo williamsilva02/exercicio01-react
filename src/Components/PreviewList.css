@@ -1,0 +1,37 @@
+.preview-card {
+    width: 600px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .preview-card h2 {
+    margin-bottom: 15px;
+  }
+  
+  .empty-message {
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .preview-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .preview-item {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+  }
+  
+  .preview-item:last-child {
+    border-bottom: none;
+  }
+  
+  .preview-item p {
+    margin: 4px 0;
+  }
+  
